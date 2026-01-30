@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.puneet.devtrack">
+
+    <application
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:label="DevTrack"
+        android:theme="@style/Theme.DevTrack.NoActionBar">
+
+        <!-- HOME -->
+        <activity
+            android:name=".HomeActivity"
+            android:exported="false"
+            android:theme="@style/Theme.DevTrack.Home" />
+
+        <!-- PROJECTS -->
+        <activity
+            android:name=".projects.ProjectsActivity"
+            android:exported="false" />
+
+        <!-- SKILLS -->
+        <activity
+            android:name=".skills.SkillsActivity"
+            android:exported="false" />
+
+        <!-- EXPERIENCE -->
+        <activity
+            android:name=".experience.ExperienceActivity"
+            android:exported="false" />
+
+        <!-- ACHIEVEMENTS -->
+        <activity
+            android:name=".achievements.AchievementsActivity"
+            android:exported="false" />
+
+        <!-- EDUCATION -->
+        <activity
+            android:name=".education.EducationActivity"
+            android:exported="false" />
+
+        <!-- CERTIFICATIONS -->
+        <activity
+            android:name=".certifications.CertificationsActivity"
+            android:exported="false" />
+
+        <!-- CONTACT -->
+        <activity
+            android:name=".contact.ContactActivity"
+            android:exported="false" />
+
+        <!-- SPLASH (LAUNCHER) -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+    </application>
+
+</manifest>

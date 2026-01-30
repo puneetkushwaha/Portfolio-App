@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/menu_projects"
+        android:title="Projects" />
+
+    <item
+        android:id="@+id/menu_skills"
+        android:title="Skills" />
+
+    <item
+        android:id="@+id/menu_experience"
+        android:title="Experience" />
+
+    <item
+        android:id="@+id/menu_education"
+        android:title="Education" />
+
+    <item
+        android:id="@+id/menu_certifications"
+        android:title="Certifications" />
+
+    <item
+        android:id="@+id/menu_achievements"
+        android:title="Achievements" />
+
+    <item
+        android:id="@+id/menu_contact"
+        android:title="Contact" />
+
+</menu>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#1E1E1E"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_marginBottom="14dp">
+
+    <!-- Role -->
+    <TextView
+        android:id="@+id/txtRole"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Software Developer Intern"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <!-- Company -->
+    <TextView
+        android:id="@+id/txtCompany"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Company Name • Location"
+        android:textColor="#CCCCCC"
+        android:textSize="14sp"
+        android:layout_marginTop="4dp" />
+
+    <!-- Duration -->
+    <TextView
+        android:id="@+id/txtDuration"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Jan 2026 – Apr 2026"
+        android:textColor="#9E9E9E"
+        android:textSize="12sp"
+        android:layout_marginTop="2dp" />
+
+    <!-- Description / Bullet Points -->
+    <TextView
+        android:id="@+id/txtDescription"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="• Worked on real-world projects\n• Collaborated with team members"
+        android:textColor="#DDDDDD"
+        android:textSize="13sp"
+        android:layout_marginTop="10dp"
+        android:lineSpacingExtra="4dp" />
+
+</LinearLayout>

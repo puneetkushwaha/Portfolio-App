@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="28dp">
+
+    <!-- Avatar container -->
+    <FrameLayout
+        android:layout_width="110dp"
+        android:layout_height="110dp"
+        android:background="#222222"
+        android:padding="10dp">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@mipmap/ic_launcher_round"
+            android:scaleType="centerCrop"/>
+    </FrameLayout>
+
+    <!-- Name -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Puneet Kushwaha"
+        android:textColor="#FFFFFF"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginTop="18dp"/>
+
+    <!-- Role -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Android / Software Developer"
+        android:textColor="#BBBBBB"
+        android:textSize="14sp"
+        android:layout_marginTop="4dp"/>
+
+    <!-- About -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Final-year Computer Science student focused on Android development, clean UI, and real-world applications."
+        android:textColor="#DDDDDD"
+        android:textSize="14sp"
+        android:gravity="center"
+        android:layout_marginTop="20dp"/>
+
+    <!-- Buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="28dp">
+
+        <Button
+            android:id="@+id/resumeBtn"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:text="Resume"
+            android:textAllCaps="false"
+            android:backgroundTint="#6C63FF"
+            android:textColor="#FFFFFF"/>
+
+        <Space
+            android:layout_width="14dp"
+            android:layout_height="wrap_content"/>
+
+        <Button
+            android:id="@+id/contactBtn"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:text="Contact"
+            android:textAllCaps="false"
+            android:backgroundTint="#2A2A2A"
+            android:textColor="#FFFFFF"/>
+    </LinearLayout>
+
+</LinearLayout>
